@@ -1,4 +1,4 @@
-<a href="https://shourya-gupta-portfolio.vercel.app/"><strong>Shourya Gupta — Software development and applied AI</strong></a>
+<a href="https://shourya-gupta-portfolio.vercel.app/"><img src="./assets/banner.png" width="100%" alt="Shourya Gupta — Software development and applied AI"></a>
 
 <p align="center">
   <a href="https://shourya-gupta-portfolio.vercel.app/"><strong>Portfolio ↗</strong></a>
@@ -13,7 +13,7 @@
   ask everyday questions and get useful answers from a database.
 </p>
 
-<a href="https://shourya-gupta-portfolio.vercel.app/#work"><strong>Featured project — Inventory Q&A</strong></a>
+<a href="https://shourya-gupta-portfolio.vercel.app/#work"><img src="./assets/project.png" width="100%" alt="Featured project — Inventory Q&A"></a>
 
 <p align="center"><em>“How many black T-shirts are left in medium?”</em></p>
 
@@ -24,7 +24,7 @@
 
 <p align="center"><a href="https://shourya-gupta-portfolio.vercel.app/#work"><strong>See the sample conversation ↗</strong></a></p>
 
-<strong>My toolkit</strong>
+<img src="./assets/skills.png" width="100%" alt="My toolkit">
 
 <p align="center">
   <strong>Languages</strong> &nbsp; ✦ &nbsp; Java · Python · SQL<br>
